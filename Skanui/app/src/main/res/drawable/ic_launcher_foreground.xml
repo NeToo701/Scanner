@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Кутики видошукача -->
+    <path
+        android:pathData="M32,45 L32,38 A6,6 0 0 1 38,32 L45,32 M63,32 L70,32 A6,6 0 0 1 76,38 L76,45 M76,63 L76,70 A6,6 0 0 1 70,76 L63,76 M45,76 L38,76 A6,6 0 0 1 32,70 L32,63"
+        android:strokeWidth="4"
+        android:strokeColor="#FF5EEAD4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Рамки «шукачів» QR -->
+    <path
+        android:pathData="M40.5,40.5h8v8h-8z M59.5,40.5h8v8h-8z M40.5,59.5h8v8h-8z"
+        android:strokeWidth="1.8"
+        android:strokeColor="#FFFFFFFF" />
+
+    <!-- Центри шукачів і модулі даних -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M42.8,42.8h3.4v3.4h-3.4z M61.8,42.8h3.4v3.4h-3.4z M42.8,61.8h3.4v3.4h-3.4z
+            M51.6,40.4h2.6v2.6h-2.6z M55.2,40.4h2.6v2.6h-2.6z M53.4,44h2.6v2.6h-2.6z M51.6,47.4h2.6v2.6h-2.6z
+            M51.6,59.4h2.6v2.6h-2.6z M55.2,59.4h2.6v2.6h-2.6z M60,59.4h2.6v2.6h-2.6z M64.8,59.4h2.6v2.6h-2.6z
+            M57.4,63h2.6v2.6h-2.6z M62.4,63h2.6v2.6h-2.6z
+            M51.6,66h2.6v2.6h-2.6z M55.2,66h2.6v2.6h-2.6z M60,66h2.6v2.6h-2.6z M64.8,66h2.6v2.6h-2.6z" />
+
+    <!-- Лінія сканування -->
+    <path
+        android:pathData="M36,54 L72,54"
+        android:strokeWidth="2.6"
+        android:strokeColor="#FF5EEAD4"
+        android:strokeLineCap="round" />
+</vector>

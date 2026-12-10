@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Скануй</string>
+
+    <!-- Сканер -->
+    <string name="scan_hint">Наведіть камеру на QR‑код або штрих‑код</string>
+    <string name="scan_found">Код розпізнано</string>
+    <string name="history">Історія</string>
+    <string name="settings">Налаштування</string>
+    <string name="cd_gallery">Сканувати з фото</string>
+    <string name="cd_flash">Ліхтарик</string>
+    <string name="cd_back">Назад</string>
+    <string name="cd_favorite">Обране</string>
+    <string name="cd_zoom">Масштаб</string>
+    <string name="gallery_no_code">На зображенні не знайдено коду</string>
+
+    <!-- Дозвіл -->
+    <string name="permission_title">Потрібен доступ до камери</string>
+    <string name="permission_body">Камера використовується лише для розпізнавання кодів. Зображення не зберігаються і нікуди не надсилаються.</string>
+    <string name="permission_denied_body">Доступ до камери вимкнено. Увімкніть його в налаштуваннях застосунку або скануйте код із фото.</string>
+    <string name="permission_grant">Надати доступ</string>
+    <string name="permission_open_settings">Відкрити налаштування</string>
+
+    <!-- Типи кодів -->
+    <string name="kind_url">Посилання</string>
+    <string name="kind_wifi">Мережа Wi‑Fi</string>
+    <string name="kind_email">Email</string>
+    <string name="kind_phone">Телефон</string>
+    <string name="kind_sms">SMS</string>
+    <string name="kind_geo">Геолокація</string>
+    <string name="kind_contact">Контакт</string>
+    <string name="kind_event">Подія</string>
+    <string name="kind_product">Товар</string>
+    <string name="kind_book">Книга (ISBN)</string>
+    <string name="kind_text">Текст</string>
+
+    <!-- Дії -->
+    <string name="action_open_link">Відкрити посилання</string>
+    <string name="action_connect_wifi">Підключитися</string>
+    <string name="action_write_email">Написати лист</string>
+    <string name="action_call">Зателефонувати</string>
+    <string name="action_send_sms">Надіслати SMS</string>
+    <string name="action_open_map">Показати на мапі</string>
+    <string name="action_add_contact">Додати контакт</string>
+    <string name="action_add_event">Додати в календар</string>
+    <string name="action_search_product">Знайти товар</string>
+    <string name="action_search_web">Шукати в інтернеті</string>
+    <string name="action_copy">Копіювати</string>
+    <string name="action_share">Поділитися</string>
+    <string name="copied">Скопійовано</string>
+    <string name="password_copied">Пароль скопійовано — вставте його під час підключення</string>
+    <string name="no_app">Немає застосунку, щоб відкрити це</string>
+    <string name="share_wifi">Wi‑Fi: %1$s\nПароль: %2$s</string>
+
+    <!-- Поля результату -->
+    <string name="label_network">Мережа</string>
+    <string name="label_password">Пароль</string>
+    <string name="label_security">Захист</string>
+    <string name="label_hidden">Прихована мережа</string>
+    <string name="wifi_open">Відкрита, без пароля</string>
+    <string name="label_email">Email</string>
+    <string name="label_subject">Тема</string>
+    <string name="label_message">Повідомлення</string>
+    <string name="label_phone">Телефон</string>
+    <string name="label_name">Імʼя</string>
+    <string name="label_org">Організація</string>
+    <string name="label_location">Місце</string>
+    <string name="label_time">Час</string>
+    <string name="label_coordinates">Координати</string>
+    <string name="label_title">Назва</string>
+    <string name="yes">Так</string>
+    <string name="show_password">Показати пароль</string>
+
+    <!-- Історія -->
+    <string name="today">Сьогодні</string>
+    <string name="yesterday">Вчора</string>
+    <string name="search_hint">Пошук в історії</string>
+    <string name="filter_all">Усі</string>
+    <string name="filter_favorites">Обрані</string>
+    <string name="history_empty_title">Поки що порожньо</string>
+    <string name="history_empty_body">Відскановані коди зʼявляться тут. Наведіть камеру на будь‑який QR‑код чи штрих‑код.</string>
+    <string name="history_nothing_found">Нічого не знайдено</string>
+    <string name="history_nothing_found_body">Спробуйте інший запит або зніміть фільтр</string>
+    <string name="history_deleted">Запис видалено</string>
+    <string name="undo">Повернути</string>
+    <string name="clear_history">Очистити історію</string>
+    <string name="clear_history_title">Очистити всю історію?</string>
+    <string name="clear_history_body">Усі збережені коди, включно з обраними, буде видалено. Цю дію неможливо скасувати.</string>
+    <string name="clear">Очистити</string>
+    <string name="cancel">Скасувати</string>
+    <plurals name="history_count">
+        <item quantity="one">%d запис</item>
+        <item quantity="few">%d записи</item>
+        <item quantity="many">%d записів</item>
+        <item quantity="other">%d запису</item>
+    </plurals>
+
+    <!-- Налаштування -->
+    <string name="settings_scanning">Сканування</string>
+    <string name="setting_vibrate">Вібрація</string>
+    <string name="setting_vibrate_desc">Легкий відгук, коли код розпізнано</string>
+    <string name="setting_sound">Звуковий сигнал</string>
+    <string name="setting_sound_desc">Короткий «біп» після сканування</string>
+    <string name="setting_autocopy">Автокопіювання</string>
+    <string name="setting_autocopy_desc">Одразу копіювати вміст коду в буфер обміну</string>
+    <string name="settings_appearance">Оформлення</string>
+    <string name="setting_theme">Тема</string>
+    <string name="theme_system">Системна</string>
+    <string name="theme_light">Світла</string>
+    <string name="theme_dark">Темна</string>
+    <string name="settings_history">Історія</string>
+    <string name="setting_save_history">Зберігати історію</string>
+    <string name="setting_save_history_desc">Відскановані коди зберігаються лише на цьому пристрої</string>
+    <string name="settings_about">Про застосунок</string>
+    <string name="about_version">Версія</string>
+    <string name="about_formats">Підтримувані формати</string>
+    <string name="about_formats_value">QR, Aztec, Data Matrix, PDF417, EAN‑13, EAN‑8, UPC‑A, UPC‑E, Code 128, Code 39, Code 93, Codabar, ITF</string>
+    <string name="about_privacy">Приватність</string>
+    <string name="about_privacy_value">Коди розпізнаються прямо на пристрої, зображення нікуди не надсилаються</string>
+</resources>
